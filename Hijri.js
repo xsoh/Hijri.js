@@ -25,10 +25,10 @@ var HijriJS = {
 			return HijriJS.gregorianToHijri(arrDate[2], arrDate[1], arrDate[0]);
 	},
 	hijriToGregorian : function hijriToGregorian(year, month, day) {
-		year = parseInt(year);
-		month = parseInt(month);
-		day = parseInt(day);
-		if (year === "NaN" || month === "NaN" || day === "NaN")
+		year = parseInt(year, 10);
+		month = parseInt(month, 10);
+		day = parseInt(day, 10);
+		if (isNaN(year) || isNaN(month) || isNaN(day))
 			return "Error Input";
 
 		var iy = year;
